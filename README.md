@@ -1,1 +1,0 @@
-# smart-temperature-mointoring-syatem-
